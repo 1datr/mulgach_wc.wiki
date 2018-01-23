@@ -20,6 +20,6 @@
 
 **_В:_** **Для каких сайтов предназначен Mulgach?**
 
-**_О:_** ![](https://3.downloader.disk.yandex.ru/preview/b94f713c95041512d632e4b54da032398d7f3f758c712af4cd34c601f925d300/inf/kKiqa7rw1-dipK1ACeHZ5G5cXc_RvOvqIa-DD_8cCeE4H81cjncXuJWWhvZouelLSBHlr22-x6xpe3u9UPHOOg%3D%3D?uid=29262991&filename=ogrteam.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&tknv=v2&size=1280x820)
+**_О:_** ![](http://i102.fastpic.ru/big/2018/0123/92/90cbfab716bb2ec4516072d059fff692.jpg)
 Впрочем, это не означает принципиальной неприменимости для остальных указанных видов сайтов. Просто в этих категориях есть признанные лидеры, с которыми Мулгач сможет всерьез тягаться лишь в будущем.
 
