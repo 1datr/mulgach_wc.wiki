@@ -20,4 +20,4 @@
 
 ## Общее строение Mulgach WC
 
-![](https://pp.userapi.com/c638219/v638219274/58c08/0xhRzEa9c0o.jpg)
+![](https://pp.userapi.com/c848520/v848520893/1e205/MPy_JE46RtI.jpg)
